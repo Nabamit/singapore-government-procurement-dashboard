@@ -1,12 +1,16 @@
 # Singapore Government Procurement (GeBIZ) Dashboard
 
-Interactive **Streamlit** executive dashboard replicating a soft-pastel Power BI design style for **Singapore Government Procurement via GeBIZ (FY2021–FY2025)**, accompanied by step-by-step **Power BI DAX formulas** and a **Color & Font Style Guide**.
+Interactive **Streamlit** executive dashboard replicating a soft-pastel Power BI design style for **Singapore Government Procurement via GeBIZ (FY2021–FY2025)**, accompanied by a full end-to-end project report, step-by-step **Power BI DAX formulas**, and a **Color & Font Style Guide**.
+
+> **Full End-to-End Project Report:** See **[REPORT.md](REPORT.md)** for the complete story from raw data understanding, cleaning, and EDA to Power BI calculated columns, DAX measures, and strategic findings.
 
 ---
 
 ## Project Structure
 
 ```text
+├── README.md                                   # Project overview & quick start
+├── REPORT.md                                   # Complete story-format project report (start to end)
 ├── app.py                                      # 3-page Power BI-styled Streamlit dashboard
 ├── requirements.txt                            # Python dependencies
 ├── .streamlit/config.toml                      # Pastel light theme configuration
